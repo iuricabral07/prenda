@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fce4ec">
+  <title>Antes de começar ❤️</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      padding: 34px 24px 48px;
+      background: #fce4ec;
+      color: #59434b;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .instructions {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto 34px;
+    }
+
+    h1 {
+      margin-bottom: 24px;
+      text-align: center;
+      font-size: clamp(28px, 4vw, 36px);
+      font-weight: normal;
+    }
+
+    ol {
+      padding-left: 30px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      padding-left: 8px;
+      font-size: clamp(17px, 2vw, 20px);
+      line-height: 1.5;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    em {
+      color: #a45b78;
+    }
+
+    .video-container {
+      width: 100%;
+      max-width: 1500px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 12px;
+      background: #f5cbd8;
+      aspect-ratio: 16 / 9;
+    }
+
+    .video-container iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 28px 16px 32px;
+      }
+
+      .instructions {
+        margin-bottom: 26px;
+      }
+
+      h1 {
+        margin-bottom: 20px;
+      }
+
+      ol {
+        padding-left: 25px;
+      }
+
+      li {
+        margin-bottom: 14px;
+      }
+
+      .video-container {
+        border-radius: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="instructions" aria-labelledby="page-title">
+      <h1 id="page-title">Antes de começar:</h1>
+      <ol>
+        <li>Clica no símbolo de transmissão de ecrã.</li>
+        <li>Seleciona <em>NOME DA TV</em> (confirma que estás com Wi-Fi e não dados móveis).</li>
+        <li>Não esquecer que alguém deve estar a gravar isto tudo para eu ter a reação. ❤️</li>
+        <li>Se o vídeo já estiver na TV, podes pôr a dar.</li>
+      </ol>
+    </section>
+
+    <section class="video-container" aria-label="Vídeo">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/htjQtGRzu6s?rel=0"
+        title="Vídeo surpresa"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </section>
+  </main>
+</body>
+</html>
